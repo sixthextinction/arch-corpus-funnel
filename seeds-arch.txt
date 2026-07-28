@@ -1,0 +1,501 @@
+url	bucket	title
+https://wiki.archlinux.org/title/AUR_helpers	article	AUR helpers
+https://wiki.archlinux.org/title/AUR_submission_guidelines	article	AUR submission guidelines
+https://wiki.archlinux.org/title/Alpm_based_tools	article	Alpm based tools
+https://wiki.archlinux.org/title/Arch_Linux	article	Arch Linux
+https://wiki.archlinux.org/title/Arch_Linux_Archive	article	Arch Linux Archive
+https://wiki.archlinux.org/title/Arch_User_Repository	article	Arch User Repository
+https://wiki.archlinux.org/title/Arch_build_system	article	Arch build system
+https://wiki.archlinux.org/title/Aurweb_RPC_interface	article	Aurweb RPC interface
+https://wiki.archlinux.org/title/Bisecting_bugs_with_Git	article	Bisecting bugs with Git
+https://wiki.archlinux.org/title/Clover	article	Clover
+https://wiki.archlinux.org/title/Desktop_environment	article	Desktop environment
+https://wiki.archlinux.org/title/Downgrading_packages	article	Downgrading packages
+https://wiki.archlinux.org/title/EFI_boot_stub	article	EFI boot stub
+https://wiki.archlinux.org/title/Frequently_asked_questions	article	Frequently asked questions
+https://wiki.archlinux.org/title/GRUB	article	GRUB
+https://wiki.archlinux.org/title/GRUB/EFI_examples	article	GRUB/EFI examples
+https://wiki.archlinux.org/title/GRUB/Tips_and_tricks	article	GRUB/Tips and tricks
+https://wiki.archlinux.org/title/GRUB_Legacy	article	GRUB Legacy
+https://wiki.archlinux.org/title/General_recommendations	article	General recommendations
+https://wiki.archlinux.org/title/Ghostmirror	article	Ghostmirror
+https://wiki.archlinux.org/title/Installation_guide	article	Installation guide
+https://wiki.archlinux.org/title/Kernel	article	Kernel
+https://wiki.archlinux.org/title/LILO	article	LILO
+https://wiki.archlinux.org/title/Limine	article	Limine
+https://wiki.archlinux.org/title/Makepkg	article	Makepkg
+https://wiki.archlinux.org/title/Makepkg-optimize	article	Makepkg-optimize
+https://wiki.archlinux.org/title/Meta_package_and_package_group	article	Meta package and package group
+https://wiki.archlinux.org/title/Mirrors	article	Mirrors
+https://wiki.archlinux.org/title/Network_configuration	article	Network configuration
+https://wiki.archlinux.org/title/Official_repositories	article	Official repositories
+https://wiki.archlinux.org/title/Official_repositories_web_interface	article	Official repositories web interface
+https://wiki.archlinux.org/title/Package_proxy_cache	article	Package proxy cache
+https://wiki.archlinux.org/title/Pacman	article	Pacman
+https://wiki.archlinux.org/title/Pacserve	article	Pacserve
+https://wiki.archlinux.org/title/Patching_packages	article	Patching packages
+https://wiki.archlinux.org/title/Pkgfile	article	Pkgfile
+https://wiki.archlinux.org/title/Pkgstats	article	Pkgstats
+https://wiki.archlinux.org/title/Rebuilderd	article	Rebuilderd
+https://wiki.archlinux.org/title/Reflector	article	Reflector
+https://wiki.archlinux.org/title/Reproducible_builds	article	Reproducible builds
+https://wiki.archlinux.org/title/Reproducible_builds/Status	article	Reproducible builds/Status
+https://wiki.archlinux.org/title/Systemd	article	Systemd
+https://wiki.archlinux.org/title/Unofficial_mirrors	article	Unofficial mirrors
+https://wiki.archlinux.org/title/Unofficial_user_repositories	article	Unofficial user repositories
+https://wiki.archlinux.org/title/Wayland	article	Wayland
+https://wiki.archlinux.org/title/Xorg	article	Xorg
+https://wiki.archlinux.org/title/ArchWiki:About	article	ArchWiki:About
+https://wiki.archlinux.org/title/ATA_over_Ethernet	article	ATA over Ethernet
+https://wiki.archlinux.org/title/Acme.sh	article	Acme.sh
+https://wiki.archlinux.org/title/Advanced_traffic_control	article	Advanced traffic control
+https://wiki.archlinux.org/title/Allow_a_program_to_continue_after_logoff	article	Allow a program to continue after logoff
+https://wiki.archlinux.org/title/Amateur_radio	article	Amateur radio
+https://wiki.archlinux.org/title/Anything-sync-daemon	article	Anything-sync-daemon
+https://wiki.archlinux.org/title/Authelia	article	Authelia
+https://wiki.archlinux.org/title/Autostarting	article	Autostarting
+https://wiki.archlinux.org/title/Binfmt_misc_for_Java	article	Binfmt misc for Java
+https://wiki.archlinux.org/title/Binfmt_misc_for_Java/Wrapper_examples	article	Binfmt misc for Java/Wrapper examples
+https://wiki.archlinux.org/title/Certbot	article	Certbot
+https://wiki.archlinux.org/title/Cjdns	article	Cjdns
+https://wiki.archlinux.org/title/Cloud-init	article	Cloud-init
+https://wiki.archlinux.org/title/Cockpit	article	Cockpit
+https://wiki.archlinux.org/title/FreeIPA	article	FreeIPA
+https://wiki.archlinux.org/title/GNS3	article	GNS3
+https://wiki.archlinux.org/title/HAproxy	article	HAproxy
+https://wiki.archlinux.org/title/IPv6	article	IPv6
+https://wiki.archlinux.org/title/IPv6_tunnel_broker_setup	article	IPv6 tunnel broker setup
+https://wiki.archlinux.org/title/ISCSI	article	ISCSI
+https://wiki.archlinux.org/title/ISCSI/Boot	article	ISCSI/Boot
+https://wiki.archlinux.org/title/ISCSI/LIO	article	ISCSI/LIO
+https://wiki.archlinux.org/title/Identd	article	Identd
+https://wiki.archlinux.org/title/Identity_management	article	Identity management
+https://wiki.archlinux.org/title/InfiniBand	article	InfiniBand
+https://wiki.archlinux.org/title/Keepalived	article	Keepalived
+https://wiki.archlinux.org/title/Kerberos	article	Kerberos
+https://wiki.archlinux.org/title/LDAP_Hosts	article	LDAP Hosts
+https://wiki.archlinux.org/title/LDAP_authentication	article	LDAP authentication
+https://wiki.archlinux.org/title/Macvtap	article	Macvtap
+https://wiki.archlinux.org/title/Metasploit_Framework	article	Metasploit Framework
+https://wiki.archlinux.org/title/NVMe_over_Fabrics	article	NVMe over Fabrics
+https://wiki.archlinux.org/title/Nessus	article	Nessus
+https://wiki.archlinux.org/title/Netatalk	article	Netatalk
+https://wiki.archlinux.org/title/Network_bridge	article	Network bridge
+https://wiki.archlinux.org/title/Network_tools	article	Network tools
+https://wiki.archlinux.org/title/Nmap	article	Nmap
+https://wiki.archlinux.org/title/Ntop	article	Ntop
+https://wiki.archlinux.org/title/Oidentd	article	Oidentd
+https://wiki.archlinux.org/title/Open-iSCSI	article	Open-iSCSI
+https://wiki.archlinux.org/title/OpenVAS	article	OpenVAS
+https://wiki.archlinux.org/title/Packet_Tracer	article	Packet Tracer
+https://wiki.archlinux.org/title/Ppp	article	Ppp
+https://wiki.archlinux.org/title/Preboot_Execution_Environment	article	Preboot Execution Environment
+https://wiki.archlinux.org/title/REFInd	article	REFInd
+https://wiki.archlinux.org/title/RabbitMQ	article	RabbitMQ
+https://wiki.archlinux.org/title/Security	article	Security
+https://wiki.archlinux.org/title/Syslinux	article	Syslinux
+https://wiki.archlinux.org/title/Systemd-boot	article	Systemd-boot
+https://wiki.archlinux.org/title/Unified_kernel_image	article	Unified kernel image
+https://wiki.archlinux.org/title/Arch_Security_Team	article	Arch Security Team
+https://wiki.archlinux.org/title/Arch_package_guidelines/Security	article	Arch package guidelines/Security
+https://wiki.archlinux.org/title/Audit_framework	article	Audit framework
+https://wiki.archlinux.org/title/Benchmarking	article	Benchmarking
+https://wiki.archlinux.org/title/Capabilities	article	Capabilities
+https://wiki.archlinux.org/title/ClamAV	article	ClamAV
+https://wiki.archlinux.org/title/Core_dump	article	Core dump
+https://wiki.archlinux.org/title/Cron	article	Cron
+https://wiki.archlinux.org/title/D-Bus	article	D-Bus
+https://wiki.archlinux.org/title/Debugging	article	Debugging
+https://wiki.archlinux.org/title/Debugging/Profiling	article	Debugging/Profiling
+https://wiki.archlinux.org/title/Default_applications	article	Default applications
+https://wiki.archlinux.org/title/Device_file	article	Device file
+https://wiki.archlinux.org/title/Disk_quota	article	Disk quota
+https://wiki.archlinux.org/title/Dm-integrity	article	Dm-integrity
+https://wiki.archlinux.org/title/Dm-verity	article	Dm-verity
+https://wiki.archlinux.org/title/Doas	article	Doas
+https://wiki.archlinux.org/title/Environment_variables	article	Environment variables
+https://wiki.archlinux.org/title/Fwupd	article	Fwupd
+https://wiki.archlinux.org/title/GPS	article	GPS
+https://wiki.archlinux.org/title/General_recommendations	article	General recommendations
+https://wiki.archlinux.org/title/Hardware_raytracing	article	Hardware raytracing
+https://wiki.archlinux.org/title/I2C	article	I2C
+https://wiki.archlinux.org/title/IPMI	article	IPMI
+https://wiki.archlinux.org/title/Improving_performance	article	Improving performance
+https://wiki.archlinux.org/title/Incron	article	Incron
+https://wiki.archlinux.org/title/Iscsi-util-bin	article	Iscsi-util-bin
+https://wiki.archlinux.org/title/Launchpad_MSP430G2	article	Launchpad MSP430G2
+https://wiki.archlinux.org/title/Linux_firmware	article	Linux firmware
+https://wiki.archlinux.org/title/MAC_address_spoofing	article	MAC address spoofing
+https://wiki.archlinux.org/title/Microcode	article	Microcode
+https://wiki.archlinux.org/title/NFC	article	NFC
+https://wiki.archlinux.org/title/Oo7	article	Oo7
+https://wiki.archlinux.org/title/PC_Engines	article	PC Engines
+https://wiki.archlinux.org/title/Preload	article	Preload
+https://wiki.archlinux.org/title/Raid-util-bin	article	Raid-util-bin
+https://wiki.archlinux.org/title/SDRplay	article	SDRplay
+https://wiki.archlinux.org/title/Samba-util-bin	article	Samba-util-bin
+https://wiki.archlinux.org/title/Screen_capture	article	Screen capture
+https://wiki.archlinux.org/title/System_maintenance	article	System maintenance
+https://wiki.archlinux.org/title/System_time	article	System time
+https://wiki.archlinux.org/title/Systemd/Timers	article	Systemd/Timers
+https://wiki.archlinux.org/title/Systemd/User	article	Systemd/User
+https://wiki.archlinux.org/title/Talkd_and_the_talk_command	article	Talkd and the talk command
+https://wiki.archlinux.org/title/Thunderbolt	article	Thunderbolt
+https://wiki.archlinux.org/title/Touchatag_RFID_Reader	article	Touchatag RFID Reader
+https://wiki.archlinux.org/title/Trusted_Platform_Module	article	Trusted Platform Module
+https://wiki.archlinux.org/title/Trusted_Platform_Module/1.2	article	Trusted Platform Module/1.2
+https://wiki.archlinux.org/title/Windows_PE	article	Windows PE
+https://wiki.archlinux.org/title/Working_with_the_serial_console	article	Working with the serial console
+https://wiki.archlinux.org/title/.NET	article	.NET
+https://wiki.archlinux.org/title/.NET_%28Polski%29	article	.NET (Polski)
+https://wiki.archlinux.org/title/.NET_Core_%28Espa%C3%B1ol%29	article	.NET Core (Español)
+https://wiki.archlinux.org/title/.NET_Core_%28Portugu%C3%AAs%29	article	.NET Core (Português)
+https://wiki.archlinux.org/title/.SRCINFO	article	.SRCINFO
+https://wiki.archlinux.org/title/.SRCINFO_%28Espa%C3%B1ol%29	article	.SRCINFO (Español)
+https://wiki.archlinux.org/title/.SRCINFO_%28Magyar%29	article	.SRCINFO (Magyar)
+https://wiki.archlinux.org/title/.SRCINFO_%28Portugu%C3%AAs%29	article	.SRCINFO (Português)
+https://wiki.archlinux.org/title/.SRCINFO_%28%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%29	article	.SRCINFO (Русский)
+https://wiki.archlinux.org/title/PRoot	article	PRoot
+https://wiki.archlinux.org/title/Parental_control	article	Parental control
+https://wiki.archlinux.org/title/Polkit	article	Polkit
+https://wiki.archlinux.org/title/Privilege_elevation_for_graphical_applications	article	Privilege elevation for graphical applications
+https://wiki.archlinux.org/title/Realtime_process_management	article	Realtime process management
+https://wiki.archlinux.org/title/Reset_lost_root_password	article	Reset lost root password
+https://wiki.archlinux.org/title/Securely_wipe_disk	article	Securely wipe disk
+https://wiki.archlinux.org/title/Securely_wipe_disk/Tips_and_tricks	article	Securely wipe disk/Tips and tricks
+https://wiki.archlinux.org/title/Session_lock	article	Session lock
+https://wiki.archlinux.org/title/Su	article	Su
+https://wiki.archlinux.org/title/Sudo	article	Sudo
+https://wiki.archlinux.org/title/Systemd-creds	article	Systemd-creds
+https://wiki.archlinux.org/title/Systemd-homed	article	Systemd-homed
+https://wiki.archlinux.org/title/Systemd/run0	article	Systemd/run0
+https://wiki.archlinux.org/title/USBGuard	article	USBGuard
+https://wiki.archlinux.org/title/Umask	article	Umask
+https://wiki.archlinux.org/title/Users_and_groups	article	Users and groups
+https://wiki.archlinux.org/title/Wireshark	article	Wireshark
+https://wiki.archlinux.org/title/X11vnc	article	X11vnc
+https://wiki.archlinux.org/title/Bash	article	Bash
+https://wiki.archlinux.org/title/Bash_%28Espa%C3%B1ol%29	article	Bash (Español)
+https://wiki.archlinux.org/title/Bash_%28%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%29	article	Bash (Русский)
+https://wiki.archlinux.org/title/Desktop_entries	article	Desktop entries
+https://wiki.archlinux.org/title/Environment_variables	article	Environment variables
+https://wiki.archlinux.org/title/Networkmanager_%28%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%29	article	Networkmanager (العربية)
+https://wiki.archlinux.org/title/Partitioning	article	Partitioning
+https://wiki.archlinux.org/title/Readline	article	Readline
+https://wiki.archlinux.org/title/Readline_%28Espa%C3%B1ol%29	article	Readline (Español)
+https://wiki.archlinux.org/title/XDG_Base_Directory	article	XDG Base Directory
+https://wiki.archlinux.org/title/X_resources	article	X resources
+https://wiki.archlinux.org/title/Xinit	article	Xinit
+https://wiki.archlinux.org/title/Xinit_%28Espa%C3%B1ol%29	article	Xinit (Español)
+https://wiki.archlinux.org/title/Xprofile	article	Xprofile
+https://wiki.archlinux.org/title/Zsh	article	Zsh
+https://wiki.archlinux.org/title/1Password	article	1Password
+https://wiki.archlinux.org/title/2bwm	article	2bwm
+https://wiki.archlinux.org/title/2bwm_%28Espa%C3%B1ol%29	article	2bwm (Español)
+https://wiki.archlinux.org/title/32-bit_package_guidelines	article	32-bit package guidelines
+https://wiki.archlinux.org/title/32-bit_package_guidelines_%28Portugu%C3%AAs%29	article	32-bit package guidelines (Português)
+https://wiki.archlinux.org/title/3D_Mouse	article	3D Mouse
+https://wiki.archlinux.org/title/Device_file	article	Device file
+https://wiki.archlinux.org/title/Domain_name_resolution	article	Domain name resolution
+https://wiki.archlinux.org/title/Frequently_asked_questions	article	Frequently asked questions
+https://wiki.archlinux.org/title/Frequently_asked_questions_%28Espa%C3%B1ol%29	article	Frequently asked questions (Español)
+https://wiki.archlinux.org/title/Frequently_asked_questions_%28Italiano%29	article	Frequently asked questions (Italiano)
+https://wiki.archlinux.org/title/Frequently_asked_questions_%28%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%29	article	Frequently asked questions (Русский)
+https://wiki.archlinux.org/title/Frequently_asked_questions_%28%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%29	article	Frequently asked questions (العربية)
+https://wiki.archlinux.org/title/Fstab	article	Fstab
+https://wiki.archlinux.org/title/GRUB_Legacy	article	GRUB Legacy
+https://wiki.archlinux.org/title/Linux_console	article	Linux console
+https://wiki.archlinux.org/title/Linux_console_%28Portugu%C3%AAs%29	article	Linux console (Português)
+https://wiki.archlinux.org/title/Network_configuration	article	Network configuration
+https://wiki.archlinux.org/title/Network_configuration_%28Espa%C3%B1ol%29	article	Network configuration (Español)
+https://wiki.archlinux.org/title/Ppp/Mobile_broadband_modem	article	Ppp/Mobile broadband modem
+https://wiki.archlinux.org/title/Random_number_generation	article	Random number generation
+https://wiki.archlinux.org/title/RepRap	article	RepRap
+https://wiki.archlinux.org/title/Tmpfs	article	Tmpfs
+https://wiki.archlinux.org/title/Tmpfs_%28Espa%C3%B1ol%29	article	Tmpfs (Español)
+https://wiki.archlinux.org/title/Users_and_groups	article	Users and groups
+https://wiki.archlinux.org/title/Users_and_groups_%28Espa%C3%B1ol%29	article	Users and groups (Español)
+https://wiki.archlinux.org/title/ArchWiki:Archive	article	ArchWiki:Archive
+https://wiki.archlinux.org/title/7-Zip	article	7-Zip
+https://wiki.archlinux.org/title/7-Zip_%28Espa%C3%B1ol%29	article	7-Zip (Español)
+https://wiki.archlinux.org/title/7-Zip_%28Magyar%29	article	7-Zip (Magyar)
+https://wiki.archlinux.org/title/7-Zip_%28%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%29	article	7-Zip (Русский)
+https://wiki.archlinux.org/title/7-Zip_%28%D9%81%D8%A7%D8%B1%D8%B3%DB%8C%29	article	7-Zip (فارسی)
+https://wiki.archlinux.org/title/ACPI_modules	article	ACPI modules
+https://wiki.archlinux.org/title/ACPI_modules_%28Espa%C3%B1ol%29	article	ACPI modules (Español)
+https://wiki.archlinux.org/title/Access_Control_Lists	article	Access Control Lists
+https://wiki.archlinux.org/title/Access_Control_Lists_%28Espa%C3%B1ol%29	article	Access Control Lists (Español)
+https://wiki.archlinux.org/title/Access_Control_Lists_%28Portugu%C3%AAs%29	article	Access Control Lists (Português)
+https://wiki.archlinux.org/title/Access_Control_Lists_%28%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%29	article	Access Control Lists (Русский)
+https://wiki.archlinux.org/title/Acpid	article	Acpid
+https://wiki.archlinux.org/title/Acpid_%28%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%29	article	Acpid (Русский)
+https://wiki.archlinux.org/title/Arch_Build_System_%28Espa%C3%B1ol%29	article	Arch Build System (Español)
+https://wiki.archlinux.org/title/Arch_build_system	article	Arch build system
+https://wiki.archlinux.org/title/Arch_build_system_%28Magyar%29	article	Arch build system (Magyar)
+https://wiki.archlinux.org/title/Arch_build_system_%28Portugu%C3%AAs%29	article	Arch build system (Português)
+https://wiki.archlinux.org/title/Arch_build_system_%28%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%29	article	Arch build system (Русский)
+https://wiki.archlinux.org/title/Codecs_and_containers	article	Codecs and containers
+https://wiki.archlinux.org/title/Frequently_asked_questions_%28%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%29	article	Frequently asked questions (Русский)
+https://wiki.archlinux.org/title/Transport_Layer_Security	article	Transport Layer Security
+https://wiki.archlinux.org/title/Vx32	article	Vx32
+https://wiki.archlinux.org/title/ArchWiki:Archive	article	ArchWiki:Archive
+https://wiki.archlinux.org/title/AIDE	article	AIDE
+https://wiki.archlinux.org/title/AIDE_%28Espa%C3%B1ol%29	article	AIDE (Español)
+https://wiki.archlinux.org/title/AMDGPU	article	AMDGPU
+https://wiki.archlinux.org/title/AMDGPU_%28Magyar%29	article	AMDGPU (Magyar)
+https://wiki.archlinux.org/title/AMDGPU_%28%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%29	article	AMDGPU (Русский)
+https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture	article	Advanced Linux Sound Architecture
+https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture/Configuration_examples	article	Advanced Linux Sound Architecture/Configuration examples
+https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture/Troubleshooting	article	Advanced Linux Sound Architecture/Troubleshooting
+https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture_%28Espa%C3%B1ol%29	article	Advanced Linux Sound Architecture (Español)
+https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture_%28Italiano%29/Configuration_examples_%28Italiano%29	article	Advanced Linux Sound Architecture (Italiano)/Configuration examples (Italiano)
+https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture_%28Magyar%29	article	Advanced Linux Sound Architecture (Magyar)
+https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture_%28Portugu%C3%AAs%29/Configuration_examples_%28Portugu%C3%AAs%29	article	Advanced Linux Sound Architecture (Português)/Configuration examples (Português)
+https://wiki.archlinux.org/title/Android_Debug_Bridge	article	Android Debug Bridge
+https://wiki.archlinux.org/title/Arch_Linux	article	Arch Linux
+https://wiki.archlinux.org/title/Arch_Linux_Archive	article	Arch Linux Archive
+https://wiki.archlinux.org/title/Netatalk	article	Netatalk
+https://wiki.archlinux.org/title/Partitioning	article	Partitioning
+https://wiki.archlinux.org/title/TOMOYO_Linux	article	TOMOYO Linux
+https://wiki.archlinux.org/title/Xorg	article	Xorg
+https://wiki.archlinux.org/title/Xorg_%28Magyar%29	article	Xorg (Magyar)
+https://wiki.archlinux.org/title/ArchWiki:Archive	article	ArchWiki:Archive
+https://wiki.archlinux.org/title/AMD_Radeon_Instinct_MI25	article	AMD Radeon Instinct MI25
+https://wiki.archlinux.org/title/AMule	article	AMule
+https://wiki.archlinux.org/title/APC_UPS	article	APC UPS
+https://wiki.archlinux.org/title/ASCII_art	article	ASCII art
+https://wiki.archlinux.org/title/ASCII_art_%28Portugu%C3%AAs%29	article	ASCII art (Português)
+https://wiki.archlinux.org/title/ASCII_art_%28%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%29	article	ASCII art (Русский)
+https://wiki.archlinux.org/title/ASUS_AT3IONT-I	article	ASUS AT3IONT-I
+https://wiki.archlinux.org/title/ASUS_C302	article	ASUS C302
+https://wiki.archlinux.org/title/ASUS_E402S	article	ASUS E402S
+https://wiki.archlinux.org/title/AMDGPU	article	AMDGPU
+https://wiki.archlinux.org/title/CUE_Splitting	article	CUE Splitting
+https://wiki.archlinux.org/title/Frequently_asked_questions	article	Frequently asked questions
+https://wiki.archlinux.org/title/Laptop	article	Laptop
+https://wiki.archlinux.org/title/Laptop/ASUS	article	Laptop/ASUS
+https://wiki.archlinux.org/title/ArchWiki:Archive	article	ArchWiki:Archive
+https://wiki.archlinux.org/title/ASUS_Eee_PC_T101MT	article	ASUS Eee PC T101MT
+https://wiki.archlinux.org/title/ASUS_ExpertBook_B9450CEA	article	ASUS ExpertBook B9450CEA
+https://wiki.archlinux.org/title/ASUS_K55VD	article	ASUS K55VD
+https://wiki.archlinux.org/title/ASUS_KCMA-D8	article	ASUS KCMA-D8
+https://wiki.archlinux.org/title/ASUS_Linux	article	ASUS Linux
+https://wiki.archlinux.org/title/ASUS_M5402	article	ASUS M5402
+https://wiki.archlinux.org/title/ASUS_MeMO_Pad_7_%28ME176C%28X%29%29	article	ASUS MeMO Pad 7 (ME176C(X))
+https://wiki.archlinux.org/title/ASUS_N550JV	article	ASUS N550JV
+https://wiki.archlinux.org/title/ASUS_N551JM	article	ASUS N551JM
+https://wiki.archlinux.org/title/ASUS_N55SF	article	ASUS N55SF
+https://wiki.archlinux.org/title/Laptop	article	Laptop
+https://wiki.archlinux.org/title/Laptop/ASUS	article	Laptop/ASUS
+https://wiki.archlinux.org/title/ArchWiki:Archive	article	ArchWiki:Archive
+https://wiki.archlinux.org/title/ASUS_ROG_G533QS	article	ASUS ROG G533QS
+https://wiki.archlinux.org/title/ASUS_ROG_GA401I	article	ASUS ROG GA401I
+https://wiki.archlinux.org/title/ASUS_ROG_GL702ZC	article	ASUS ROG GL702ZC
+https://wiki.archlinux.org/title/ASUS_ROG_GX650P	article	ASUS ROG GX650P
+https://wiki.archlinux.org/title/ASUS_ROG_STRIX_G17_%282022%29	article	ASUS ROG STRIX G17 (2022)
+https://wiki.archlinux.org/title/ASUS_ROG_STRIX_G732LXS	article	ASUS ROG STRIX G732LXS
+https://wiki.archlinux.org/title/ASUS_ROG_Zephyrus_Duo_15_GX550	article	ASUS ROG Zephyrus Duo 15 GX550
+https://wiki.archlinux.org/title/ASUS_ROG_Zephyrus_G14_%282022%29_GA402	article	ASUS ROG Zephyrus G14 (2022) GA402
+https://wiki.archlinux.org/title/ASUS_ROG_Zephyrus_G16_%282023%29_GU603	article	ASUS ROG Zephyrus G16 (2023) GU603
+https://wiki.archlinux.org/title/ASUS_TUF_DASH_F15_%282021%29	article	ASUS TUF DASH F15 (2021)
+https://wiki.archlinux.org/title/ASUS_TUF_DASH_F15_%282022%29	article	ASUS TUF DASH F15 (2022)
+https://wiki.archlinux.org/title/ASUS_TX201LA	article	ASUS TX201LA
+https://wiki.archlinux.org/title/ASUS_Vivobook_X513EAN	article	ASUS Vivobook X513EAN
+https://wiki.archlinux.org/title/ASUS_X421IA	article	ASUS X421IA
+https://wiki.archlinux.org/title/ASUS_X455LF	article	ASUS X455LF
+https://wiki.archlinux.org/title/ASUS_Zenbook_Prime_UX31A	article	ASUS Zenbook Prime UX31A
+https://wiki.archlinux.org/title/ASUS_Zenbook_Pro_UX501	article	ASUS Zenbook Pro UX501
+https://wiki.archlinux.org/title/ASUS_Zenbook_Q408UG	article	ASUS Zenbook Q408UG
+https://wiki.archlinux.org/title/ASUS_Zenbook_UM3402YA	article	ASUS Zenbook UM3402YA
+https://wiki.archlinux.org/title/ASUS_Zenbook_UM3402YAR	article	ASUS Zenbook UM3402YAR
+https://wiki.archlinux.org/title/ASUS_Zenbook_UM3504DA	article	ASUS Zenbook UM3504DA
+https://wiki.archlinux.org/title/ASUS_Zenbook_UM425	article	ASUS Zenbook UM425
+https://wiki.archlinux.org/title/ASUS_Zenbook_UM5606	article	ASUS Zenbook UM5606
+https://wiki.archlinux.org/title/ASUS_Zenbook_UX301LA	article	ASUS Zenbook UX301LA
+https://wiki.archlinux.org/title/ASUS_Zenbook_UX303	article	ASUS Zenbook UX303
+https://wiki.archlinux.org/title/ASUS_Zenbook_UX305	article	ASUS Zenbook UX305
+https://wiki.archlinux.org/title/ASUS_Zenbook_UX31E	article	ASUS Zenbook UX31E
+https://wiki.archlinux.org/title/ASUS_Zenbook_UX330UA	article	ASUS Zenbook UX330UA
+https://wiki.archlinux.org/title/ASUS_Zenbook_UX333/433/533	article	ASUS Zenbook UX333/433/533
+https://wiki.archlinux.org/title/ASUS_Zenbook_UX390	article	ASUS Zenbook UX390
+https://wiki.archlinux.org/title/ASUS_Zenbook_UX430/UX530	article	ASUS Zenbook UX430/UX530
+https://wiki.archlinux.org/title/Laptop/ASUS	article	Laptop/ASUS
+https://wiki.archlinux.org/title/ASUS_Zenbook_UX390_%28Espa%C3%B1ol%29	article	ASUS Zenbook UX390 (Español)
+https://wiki.archlinux.org/title/ASUS_Zenbook_UX430/UX530	article	ASUS Zenbook UX430/UX530
+https://wiki.archlinux.org/title/ASUS_Zenbook_UX51Vz	article	ASUS Zenbook UX51Vz
+https://wiki.archlinux.org/title/ASUS_Zenbook_UX534	article	ASUS Zenbook UX534
+https://wiki.archlinux.org/title/ASUS_x205ta	article	ASUS x205ta
+https://wiki.archlinux.org/title/ATI	article	ATI
+https://wiki.archlinux.org/title/ATI_%28%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%29	article	ATI (Русский)
+https://wiki.archlinux.org/title/AUR_Cleanup_Day	article	AUR Cleanup Day
+https://wiki.archlinux.org/title/AUR_Cleanup_Day_%28Magyar%29	article	AUR Cleanup Day (Magyar)
+https://wiki.archlinux.org/title/AUR_helpers	article	AUR helpers
+https://wiki.archlinux.org/title/AUR_helpers_%28%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%29	article	AUR helpers (Русский)
+https://wiki.archlinux.org/title/Arch_User_Repository	article	Arch User Repository
+https://wiki.archlinux.org/title/Arch_User_Repository_%28Espa%C3%B1ol%29	article	Arch User Repository (Español)
+https://wiki.archlinux.org/title/Arch_User_Repository_%28Italiano%29	article	Arch User Repository (Italiano)
+https://wiki.archlinux.org/title/Arch_User_Repository_%28Magyar%29	article	Arch User Repository (Magyar)
+https://wiki.archlinux.org/title/Arch_User_Repository_%28Portugu%C3%AAs%29	article	Arch User Repository (Português)
+https://wiki.archlinux.org/title/Arch_User_Repository_%28%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%29	article	Arch User Repository (Русский)
+https://wiki.archlinux.org/title/Package_Maintainer_guidelines	article	Package Maintainer guidelines
+https://wiki.archlinux.org/title/ArchWiki:Archive	article	ArchWiki:Archive
+https://wiki.archlinux.org/title/ArchWiki:Translation_Team_%28%C4%8Ce%C5%A1tina%29	article	ArchWiki:Translation Team (Čeština)
+https://wiki.archlinux.org/title/AUR_helpers_%28Fran%C3%A7ais%29	article	AUR helpers (Français)
+https://wiki.archlinux.org/title/AUR_helpers_%28Italiano%29	article	AUR helpers (Italiano)
+https://wiki.archlinux.org/title/AUR_helpers_%28Magyar%29	article	AUR helpers (Magyar)
+https://wiki.archlinux.org/title/AUR_helpers_%28Portugu%C3%AAs%29	article	AUR helpers (Português)
+https://wiki.archlinux.org/title/AUR_helpers_%28%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%29	article	AUR helpers (Русский)
+https://wiki.archlinux.org/title/AUR_helpers_%28%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0%29	article	AUR helpers (Українська)
+https://wiki.archlinux.org/title/AUR_submission_guidelines_%28Magyar%29	article	AUR submission guidelines (Magyar)
+https://wiki.archlinux.org/title/AUR_submission_guidelines_%28Portugu%C3%AAs%29	article	AUR submission guidelines (Português)
+https://wiki.archlinux.org/title/AUR_submission_guidelines_%28%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%29	article	AUR submission guidelines (Русский)
+https://wiki.archlinux.org/title/AVR	article	AVR
+https://wiki.archlinux.org/title/AWK	article	AWK
+https://wiki.archlinux.org/title/.SRCINFO	article	.SRCINFO
+https://wiki.archlinux.org/title/AUR_helpers	article	AUR helpers
+https://wiki.archlinux.org/title/AUR_submission_guidelines	article	AUR submission guidelines
+https://wiki.archlinux.org/title/Arch_User_Repository	article	Arch User Repository
+https://wiki.archlinux.org/title/Arch_User_Repository_%28Espa%C3%B1ol%29	article	Arch User Repository (Español)
+https://wiki.archlinux.org/title/Arch_User_Repository_%28%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%29	article	Arch User Repository (Русский)
+https://wiki.archlinux.org/title/Arch_package_guidelines	article	Arch package guidelines
+https://wiki.archlinux.org/title/Core_utilities_%28Espa%C3%B1ol%29	article	Core utilities (Español)
+https://wiki.archlinux.org/title/Core_utilities_%28%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%29	article	Core utilities (Русский)
+https://wiki.archlinux.org/title/Package_Maintainer_guidelines	article	Package Maintainer guidelines
+https://wiki.archlinux.org/title/Package_Maintainer_guidelines_%28Magyar%29	article	Package Maintainer guidelines (Magyar)
+https://wiki.archlinux.org/title/Package_Maintainer_guidelines_%28Portugu%C3%AAs%29	article	Package Maintainer guidelines (Português)
+https://wiki.archlinux.org/title/ArchWiki:Archive	article	ArchWiki:Archive
+https://wiki.archlinux.org/title/Talk:ArchWiki:About	talk	Talk:ArchWiki:About
+https://wiki.archlinux.org/title/Talk:.NET	talk	Talk:.NET
+https://wiki.archlinux.org/title/Talk:.SRCINFO	talk	Talk:.SRCINFO
+https://wiki.archlinux.org/title/Talk:32-bit_package_guidelines	talk	Talk:32-bit package guidelines
+https://wiki.archlinux.org/title/Talk:7-Zip	talk	Talk:7-Zip
+https://wiki.archlinux.org/title/Talk:ACPI_modules	talk	Talk:ACPI modules
+https://wiki.archlinux.org/title/Talk:AMDGPU	talk	Talk:AMDGPU
+https://wiki.archlinux.org/title/Talk:AMDGPU_PRO	talk	Talk:AMDGPU PRO
+https://wiki.archlinux.org/title/Talk:AMD_Radeon_Instinct_MI25	talk	Talk:AMD Radeon Instinct MI25
+https://wiki.archlinux.org/title/Talk:AMule	talk	Talk:AMule
+https://wiki.archlinux.org/title/Talk:APC_UPS	talk	Talk:APC UPS
+https://wiki.archlinux.org/title/Talk:Arch_Linux	talk	Talk:Arch Linux
+https://wiki.archlinux.org/title/Talk:Arch_User_Repository	talk	Talk:Arch User Repository
+https://wiki.archlinux.org/title/Talk:Arch_build_system	talk	Talk:Arch build system
+https://wiki.archlinux.org/title/Talk:Desktop_environment	talk	Talk:Desktop environment
+https://wiki.archlinux.org/title/Talk:Frequently_asked_questions	talk	Talk:Frequently asked questions
+https://wiki.archlinux.org/title/Talk:General_recommendations	talk	Talk:General recommendations
+https://wiki.archlinux.org/title/Talk:Installation_guide	talk	Talk:Installation guide
+https://wiki.archlinux.org/title/Talk:Kernel	talk	Talk:Kernel
+https://wiki.archlinux.org/title/Talk:Makepkg	talk	Talk:Makepkg
+https://wiki.archlinux.org/title/Talk:Network_configuration	talk	Talk:Network configuration
+https://wiki.archlinux.org/title/Talk:Official_repositories	talk	Talk:Official repositories
+https://wiki.archlinux.org/title/Talk:Pacman	talk	Talk:Pacman
+https://wiki.archlinux.org/title/Talk:Systemd	talk	Talk:Systemd
+https://wiki.archlinux.org/title/Talk:Wayland	talk	Talk:Wayland
+https://wiki.archlinux.org/title/Talk:Xorg	talk	Talk:Xorg
+https://wiki.archlinux.org/title/Talk:Advanced_Linux_Sound_Architecture	talk	Talk:Advanced Linux Sound Architecture
+https://wiki.archlinux.org/title/Talk:Advanced_Linux_Sound_Architecture/Troubleshooting	talk	Talk:Advanced Linux Sound Architecture/Troubleshooting
+https://wiki.archlinux.org/title/Talk:Laptop/ASUS	talk	Talk:Laptop/ASUS
+https://wiki.archlinux.org/title/Talk:Partitioning	talk	Talk:Partitioning
+https://wiki.archlinux.org/title/Template:-	template	Template:-
+https://wiki.archlinux.org/title/Template:AR	template	Template:AR
+https://wiki.archlinux.org/title/Template:AUR	template	Template:AUR
+https://wiki.archlinux.org/title/Template:Accuracy	template	Template:Accuracy
+https://wiki.archlinux.org/title/Template:App	template	Template:App
+https://wiki.archlinux.org/title/Template:Archive	template	Template:Archive
+https://wiki.archlinux.org/title/Template:Archived_page	template	Template:Archived page
+https://wiki.archlinux.org/title/Template:B	template	Template:B
+https://wiki.archlinux.org/title/Template:Bad_translation	template	Template:Bad translation
+https://wiki.archlinux.org/title/Template:Bad_translation_%28Catal%C3%A0%29	template	Template:Bad translation (Català)
+https://wiki.archlinux.org/title/Template:Bad_translation_%28Espa%C3%B1ol%29	template	Template:Bad translation (Español)
+https://wiki.archlinux.org/title/Template:Bad_translation_%28Fran%C3%A7ais%29	template	Template:Bad translation (Français)
+https://wiki.archlinux.org/title/Template:Bad_translation_%28Italiano%29	template	Template:Bad translation (Italiano)
+https://wiki.archlinux.org/title/Template:Bad_translation_%28Magyar%29	template	Template:Bad translation (Magyar)
+https://wiki.archlinux.org/title/Template:Bad_translation_%28Polski%29	template	Template:Bad translation (Polski)
+https://wiki.archlinux.org/title/Template:Bad_translation_%28Portugu%C3%AAs%29	template	Template:Bad translation (Português)
+https://wiki.archlinux.org/title/Template:Bad_translation_%28Suomi%29	template	Template:Bad translation (Suomi)
+https://wiki.archlinux.org/title/Template:Bad_translation_%28T%C3%BCrk%C3%A7e%29	template	Template:Bad translation (Türkçe)
+https://wiki.archlinux.org/title/Help:Article_naming_guidelines	help	Help:Article naming guidelines
+https://wiki.archlinux.org/title/Help:Article_naming_guidelines_%28Espa%C3%B1ol%29	help	Help:Article naming guidelines (Español)
+https://wiki.archlinux.org/title/Help:Article_naming_guidelines_%28Magyar%29	help	Help:Article naming guidelines (Magyar)
+https://wiki.archlinux.org/title/Help:Article_naming_guidelines_%28Portugu%C3%AAs%29	help	Help:Article naming guidelines (Português)
+https://wiki.archlinux.org/title/Help:Article_naming_guidelines_%28T%C3%BCrk%C3%A7e%29	help	Help:Article naming guidelines (Türkçe)
+https://wiki.archlinux.org/title/Help:Article_naming_guidelines_%28%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%29	help	Help:Article naming guidelines (Русский)
+https://wiki.archlinux.org/title/Help:Browsing	help	Help:Browsing
+https://wiki.archlinux.org/title/Help:Browsing_%28Bosanski%29	help	Help:Browsing (Bosanski)
+https://wiki.archlinux.org/title/Help:Browsing_%28Catal%C3%A0%29	help	Help:Browsing (Català)
+https://wiki.archlinux.org/title/Help:Browsing_%28Espa%C3%B1ol%29	help	Help:Browsing (Español)
+https://wiki.archlinux.org/title/Help:Browsing_%28Magyar%29	help	Help:Browsing (Magyar)
+https://wiki.archlinux.org/title/Help:Browsing_%28Polski%29	help	Help:Browsing (Polski)
+https://wiki.archlinux.org/title/Help:Browsing_%28Portugu%C3%AAs%29	help	Help:Browsing (Português)
+https://wiki.archlinux.org/title/Help:Browsing_%28Suomi%29	help	Help:Browsing (Suomi)
+https://wiki.archlinux.org/title/Comparison_of_desktop_environments	list	Comparison of desktop environments
+https://wiki.archlinux.org/title/Comparison_of_tiling_compositors	list	Comparison of tiling compositors
+https://wiki.archlinux.org/title/List_of_applications	list	List of applications
+https://wiki.archlinux.org/title/List_of_applications/Multimedia	list	List of applications/Multimedia
+https://wiki.archlinux.org/title/List_of_applications/Other	list	List of applications/Other
+https://wiki.archlinux.org/title/List_of_applications/Science	list	List of applications/Science
+https://wiki.archlinux.org/title/List_of_applications/Security	list	List of applications/Security
+https://wiki.archlinux.org/title/List_of_applications_%28Bosanski%29	list	List of applications (Bosanski)
+https://wiki.archlinux.org/title/List_of_applications_%28Espa%C3%B1ol%29	list	List of applications (Español)
+https://wiki.archlinux.org/title/List_of_applications_%28Italiano%29	list	List of applications (Italiano)
+https://wiki.archlinux.org/title/List_of_applications_%28Lietuvi%C5%B3%29	list	List of applications (Lietuvių)
+https://wiki.archlinux.org/title/List_of_applications_%28Polski%29	list	List of applications (Polski)
+https://wiki.archlinux.org/title/List_of_applications_%28T%C3%BCrk%C3%A7e%29	list	List of applications (Türkçe)
+https://wiki.archlinux.org/title/List_of_applications_%28%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80%29	list	List of applications (हिन्दी)
+https://wiki.archlinux.org/title/ASUS_Zenbook_UX333/433/533	stub	ASUS Zenbook UX333/433/533
+https://wiki.archlinux.org/title/ASUS_Zenbook_UX430/UX530	stub	ASUS Zenbook UX430/UX530
+https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture/Configuration_examples	stub	Advanced Linux Sound Architecture/Configuration examples
+https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture/Troubleshooting	stub	Advanced Linux Sound Architecture/Troubleshooting
+https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture_%28Italiano%29/Configuration_examples_%28Italiano%29	stub	Advanced Linux Sound Architecture (Italiano)/Configuration examples (Italiano)
+https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture_%28Magyar%29/Configuration_examples_%28Magyar%29	stub	Advanced Linux Sound Architecture (Magyar)/Configuration examples (Magyar)
+https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture_%28Magyar%29/Troubleshooting_%28Magyar%29	stub	Advanced Linux Sound Architecture (Magyar)/Troubleshooting (Magyar)
+https://wiki.archlinux.org/title/Advanced_Linux_Sound_Architecture_%28Portugu%C3%AAs%29/Configuration_examples_%28Portugu%C3%AAs%29	stub	Advanced Linux Sound Architecture (Português)/Configuration examples (Português)
+https://wiki.archlinux.org/title/Apache_HTTP_Server/mod_fcgid	stub	Apache HTTP Server/mod fcgid
+https://wiki.archlinux.org/title/Apache_HTTP_Server/mod_gnutls	stub	Apache HTTP Server/mod gnutls
+https://wiki.archlinux.org/title/Apache_HTTP_Server/mod_perl	stub	Apache HTTP Server/mod perl
+https://wiki.archlinux.org/title/Apache_HTTP_Server/mod_wsgi	stub	Apache HTTP Server/mod wsgi
+https://wiki.archlinux.org/title/Apache_HTTP_Server_%28Espa%C3%B1ol%29/mod_fcgid_%28Espa%C3%B1ol%29	stub	Apache HTTP Server (Español)/mod fcgid (Español)
+https://wiki.archlinux.org/index.php?title=AUR_helpers	url_variant	AUR helpers
+https://wiki.archlinux.org/title/AUR_submission_guidelines#See_also	url_variant	AUR submission guidelines
+https://wiki.archlinux.org/title/Alpm_based_tools?utm_source=arch-corpus-funnel	url_variant	Alpm based tools
+https://wiki.archlinux.org/index.php?title=Arch_Linux&utm_medium=test	url_variant	Arch Linux
+https://wiki.archlinux.org/title/Arch_Linux_Archive#Installation	url_variant	Arch Linux Archive
+https://wiki.archlinux.org/index.php?title=Arch_User_Repository	url_variant	Arch User Repository
+https://wiki.archlinux.org/title/Arch_build_system#See_also	url_variant	Arch build system
+https://wiki.archlinux.org/title/Aurweb_RPC_interface?utm_source=arch-corpus-funnel	url_variant	Aurweb RPC interface
+https://wiki.archlinux.org/index.php?title=Bisecting_bugs_with_Git&utm_medium=test	url_variant	Bisecting bugs with Git
+https://wiki.archlinux.org/title/Clover#Installation	url_variant	Clover
+https://wiki.archlinux.org/index.php?title=Desktop_environment	url_variant	Desktop environment
+https://wiki.archlinux.org/title/Downgrading_packages#See_also	url_variant	Downgrading packages
+https://wiki.archlinux.org/title/EFI_boot_stub?utm_source=arch-corpus-funnel	url_variant	EFI boot stub
+https://wiki.archlinux.org/index.php?title=Frequently_asked_questions&utm_medium=test	url_variant	Frequently asked questions
+https://wiki.archlinux.org/title/GRUB#Installation	url_variant	GRUB
+https://wiki.archlinux.org/index.php?title=GRUB/EFI_examples	url_variant	GRUB/EFI examples
+https://wiki.archlinux.org/title/GRUB/Tips_and_tricks#See_also	url_variant	GRUB/Tips and tricks
+https://wiki.archlinux.org/title/GRUB_Legacy?utm_source=arch-corpus-funnel	url_variant	GRUB Legacy
+https://wiki.archlinux.org/index.php?title=AUR_helpers&oldid=870082	near_dup	AUR helpers (oldid=870082)
+https://wiki.archlinux.org/index.php?title=AUR_submission_guidelines&oldid=844830	near_dup	AUR submission guidelines (oldid=844830)
+https://wiki.archlinux.org/index.php?title=Alpm_based_tools&oldid=804348	near_dup	Alpm based tools (oldid=804348)
+https://wiki.archlinux.org/index.php?title=Arch_Linux&oldid=839501	near_dup	Arch Linux (oldid=839501)
+https://wiki.archlinux.org/index.php?title=Arch_Linux_Archive&oldid=868908	near_dup	Arch Linux Archive (oldid=868908)
+https://wiki.archlinux.org/index.php?title=Arch_User_Repository&oldid=869281	near_dup	Arch User Repository (oldid=869281)
+https://wiki.archlinux.org/index.php?title=Arch_build_system&oldid=839710	near_dup	Arch build system (oldid=839710)
+https://wiki.archlinux.org/index.php?title=Aurweb_RPC_interface&oldid=746797	near_dup	Aurweb RPC interface (oldid=746797)
+https://wiki.archlinux.org/index.php?title=Bisecting_bugs_with_Git&oldid=873582	near_dup	Bisecting bugs with Git (oldid=873582)
+https://wiki.archlinux.org/index.php?title=Clover&oldid=777096	near_dup	Clover (oldid=777096)
+https://wiki.archlinux.org/index.php?title=Desktop_environment&oldid=858512	near_dup	Desktop environment (oldid=858512)
+https://wiki.archlinux.org/index.php?title=Downgrading_packages&oldid=847153	near_dup	Downgrading packages (oldid=847153)
+https://wiki.archlinux.org/index.php?title=EFI_boot_stub&oldid=845883	near_dup	EFI boot stub (oldid=845883)
+https://wiki.archlinux.org/index.php?title=Frequently_asked_questions&oldid=853606	near_dup	Frequently asked questions (oldid=853606)
+https://wiki.archlinux.org/index.php?title=GRUB&oldid=847289	near_dup	GRUB (oldid=847289)
+https://wiki.archlinux.org/index.php?title=GRUB/EFI_examples&oldid=786621	near_dup	GRUB/EFI examples (oldid=786621)
+https://wiki.archlinux.org/index.php?title=GRUB/Tips_and_tricks&oldid=846700	near_dup	GRUB/Tips and tricks (oldid=846700)
+https://wiki.archlinux.org/index.php?title=GRUB_Legacy&oldid=827739	near_dup	GRUB Legacy (oldid=827739)
+https://wiki.archlinux.org/index.php?title=General_recommendations&oldid=872252	near_dup	General recommendations (oldid=872252)
+https://wiki.archlinux.org/index.php?title=Ghostmirror&oldid=822833	near_dup	Ghostmirror (oldid=822833)
+https://wiki.archlinux.org/index.php?title=Installation_guide&oldid=853283	near_dup	Installation guide (oldid=853283)
+https://wiki.archlinux.org/index.php?title=Kernel&oldid=870540	near_dup	Kernel (oldid=870540)
+https://wiki.archlinux.org/index.php?title=LILO&oldid=714606	near_dup	LILO (oldid=714606)
+https://wiki.archlinux.org/index.php?title=Limine&oldid=870672	near_dup	Limine (oldid=870672)
+https://wiki.archlinux.org/index.php?title=Makepkg&oldid=866021	near_dup	Makepkg (oldid=866021)
+https://wiki.archlinux.org/index.php?title=Makepkg-optimize&oldid=709232	near_dup	Makepkg-optimize (oldid=709232)
+https://wiki.archlinux.org/index.php?title=Meta_package_and_package_group&oldid=729678	near_dup	Meta package and package group (oldid=729678)
+https://wiki.archlinux.org/index.php?title=Mirrors&oldid=869900	near_dup	Mirrors (oldid=869900)

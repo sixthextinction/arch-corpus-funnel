@@ -1,0 +1,10 @@
+data/*.html
+fetch_log.jsonl
+manifest.jsonl
+pipeline_summary.json
+reports/
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
